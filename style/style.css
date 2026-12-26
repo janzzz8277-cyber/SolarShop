@@ -177,7 +177,6 @@ body {
 }
 
 .item {
-  overflow: hidden;
   display: flex;
   flex-direction: column;
   border: 1px solid #e2e8f0;
