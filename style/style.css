@@ -82,7 +82,6 @@ body {
 }
 
 .intro-box {
-  overflow: hidden;
   display: flex;
   flex-direction: column;
 }
@@ -95,7 +94,6 @@ body {
 }
 
 .block {
-  scroll-margin-top: 63px;
   padding: 45px 0;
 }
 

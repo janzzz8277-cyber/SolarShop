@@ -27,11 +27,6 @@
   .menu a {
     margin: 0 16px 0 0;
   }
-
-  .block {
-    scroll-margin-top: 100px;
-  }
-
   .intro-grid {
     display: flex;
     flex-direction: column;
